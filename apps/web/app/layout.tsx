@@ -163,6 +163,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Providers isEmbed={isEmbed} nonce={nonce} country={country}>
           <AppRouterI18nProvider translations={translations} locale={locale} ns={ns}>
             {children}
+            <script src="https://inflight.review/widget.js" data-org="z00y649e" async></script>
           </AppRouterI18nProvider>
         </Providers>
       </body>
